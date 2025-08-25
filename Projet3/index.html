@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Horloge & Minuterie</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+  <div class="container">
+    <h1>Horloge & Minuterie</h1>
+
+    <!-- Bouton pour changer de thème -->
+    <button id="theme-toggle" class="btn">Thème Sombre</button>
+
+    <!-- Section Horloge -->
+    <section class="clock-section">
+      <h2>Horloge</h2>
+      <div id="clock">00:00:00</div>
+    </section>
+
+    <!-- Section Minuterie -->
+    <section class="timer-section">
+      <h2>Minuterie</h2>
+      <div class="timer-input">
+        <input type="number" id="minutes" placeholder="Min" min="0" max="59" />
+        <span>:</span>
+        <input type="number" id="seconds" placeholder="Sec" min="0" max="59" />
+      </div>
+      <div class="timer-controls">
+        <button id="start-btn" class="btn">Démarrer</button>
+        <button id="pause-btn" class="btn">Pause</button>
+        <button id="reset-btn" class="btn">Réinitialiser</button>
+      </div>
+      <div id="timer">00:00</div>
+    </section>
+  </div>
+
+  <!-- Son d'alerte -->
+  <audio id="alert-sound" src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
